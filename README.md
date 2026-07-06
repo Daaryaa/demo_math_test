@@ -1,2 +1,2 @@
-# demo_photo_editor
-demo photo_editor C#
+# demo_math_test
+demo math_test C#
